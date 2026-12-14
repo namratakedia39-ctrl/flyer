@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>First Horizon A5 Flyer (Front and Back)</title>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<style>
+@page{size:154mm 216mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#cfd6e4}
+body{font-family:'Century Gothic','CenturyGothic','Apple Gothic','URW Gothic','Questrial',system-ui,sans-serif;color:#1c2a44;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+.page{width:154mm;height:216mm;margin:8mm auto;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 20px rgba(0,0,0,.25);page-break-after:always;break-after:page}
+
+/* ---------- FRONT ---------- */
+.f-top{background:#13284F;padding:8mm 8mm 5mm;display:flex;align-items:center;gap:4mm;border-bottom:1.5mm solid #F2A21E}
+.logo{width:15mm;height:15mm;background:#fff;border-radius:3mm;padding:1.2mm;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.logo img{max-width:100%;max-height:100%}
+.bn b{display:block;color:#fff;font-size:13pt;letter-spacing:.08em;line-height:1.15}
+.bn small{display:block;color:#dbe3f2;font-size:9pt;margin:.6mm 0}
+.bn span{color:#F2A21E;font-size:9pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+
+.f-hero{padding:6mm 8mm 0}
+.badge{display:inline-block;background:#F2A21E;color:#13284F;font-weight:700;font-size:9.5pt;letter-spacing:.07em;text-transform:uppercase;padding:1.8mm 4.5mm;border-radius:20mm}
+.f-hero h1{color:#13284F;font-size:24pt;line-height:1.15;margin-top:3.5mm;font-weight:700}
+.f-hero p{color:#4a5a78;font-size:10pt;margin-top:2.5mm;line-height:1.4}
+
+.f-art{flex:1;min-height:0;margin-top:4mm}
+.f-art svg{display:block;width:100%;height:100%}
+
+.f-points{padding:5mm 8mm 0;display:grid;gap:2.2mm}
+.pt{display:flex;gap:3mm;align-items:center;background:#F6F8FC;border-radius:3mm;padding:2.3mm 3.5mm;font-size:10pt;font-weight:700;color:#13284F;line-height:1.3}
+.pt i{flex:0 0 auto;width:6mm;height:6mm;border-radius:50%;background:#13284F;color:#F2A21E;font-style:normal;font-size:9pt;display:flex;align-items:center;justify-content:center}
+
+.cta{margin:4.5mm 8mm 4.5mm;text-align:center;background:#F2A21E;color:#13284F;font-weight:700;font-size:11.5pt;letter-spacing:.04em;padding:3mm;border-radius:20mm}
+
+.strip{background:#13284F;color:#fff;padding:3mm 8mm 8mm;display:flex;align-items:center;gap:4mm}
+.strip .txt{flex:1;font-size:9.5pt;line-height:1.6}
+.strip .txt b{color:#F2A21E}
+.strip .scan{display:block;margin-top:1.5mm;color:#F2A21E;font-weight:700;font-size:9.5pt}
+.qr{flex:0 0 auto;width:26mm;height:26mm;background:#fff;border-radius:2.5mm;padding:1.5mm}
+.qr img{display:block;width:100%;height:100%}
+
+/* ---------- BACK ---------- */
+.b-body{flex:1;padding:8mm 8mm 0;display:flex;flex-direction:column;justify-content:space-between;min-height:0}
+.eyebrow{color:#F2A21E;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:9pt;margin-bottom:1.2mm}
+.b-body h2{color:#13284F;font-size:16pt;line-height:1.2;margin-bottom:3mm}
+.b-body h3{color:#13284F;font-size:11pt;margin-bottom:2.5mm}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}
+.card{background:#F6F8FC;border-top:1mm solid #F2A21E;border-radius:2.5mm;padding:2.8mm 3mm;display:flex;gap:2.5mm;align-items:flex-start;font-size:9pt;line-height:1.35}
+.card i{flex:0 0 auto;width:6.5mm;height:6.5mm;border-radius:50%;background:#13284F;color:#F2A21E;font-style:normal;font-weight:700;font-size:9pt;display:flex;align-items:center;justify-content:center}
+
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:2.5mm}
+.chip{border:.3mm solid #dfe5f0;border-top:1mm solid #13284F;border-radius:2.5mm;padding:2.2mm 2mm;text-align:center;line-height:1.3}
+.chip b{display:block;color:#13284F;font-size:9.5pt}
+.chip span{display:block;font-size:9pt;color:#4a5a78}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr)}
+.st{text-align:center;position:relative;padding:0 1mm;font-size:9pt;line-height:1.3;font-weight:700;color:#13284F}
+.st i{display:flex;width:8mm;height:8mm;border-radius:50%;background:#13284F;color:#F2A21E;font-style:normal;font-weight:700;font-size:10pt;align-items:center;justify-content:center;margin:0 auto 1.8mm;position:relative;z-index:1}
+.st:not(:last-child):after{content:"";position:absolute;top:4mm;left:calc(50% + 5mm);width:calc(100% - 10mm);height:.5mm;background:#F2A21E}
+
+.gold{margin-top:4mm;background:#F2A21E;color:#13284F;text-align:center;padding:2.6mm 8mm;font-weight:700;font-size:10pt;line-height:1.4}
+.gold small{display:block;font-weight:400;font-size:9pt}
+
+.b-foot{background:#13284F;color:#fff;padding:3.5mm 8mm 8mm;display:flex;align-items:center;gap:4mm}
+.b-foot .txt{flex:1;font-size:9pt;line-height:1.55}
+.b-foot .txt div{margin-bottom:.8mm}
+.b-foot b{color:#F2A21E}
+.b-foot .scan{color:#F2A21E;font-weight:700}
+
+@media print{
+  html,body{background:#13284F}
+  .page{margin:0;box-shadow:none;height:215.6mm}
+  .page:last-child{page-break-after:auto;break-after:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= FRONT ================= -->
+<div class="page">
+
+  <div class="f-top">
+    <div class="logo"><img src="logo.png" alt="First Horizon logo"></div>
+    <div class="bn">
+      <b>FIRST HORIZON</b>
+      <small>by The Dnyanoday</small>
+      <span>Nurturing Future Leaders</span>
+    </div>
+  </div>
+
+  <div class="f-hero">
+    <span class="badge">Admissions Open &middot; Session 2027-28</span>
+    <h1>Where Every Child's Horizon Begins</h1>
+    <p>Tiny Seed &middot; Little Blossom &middot; Rising Stars &middot; Shining Vista</p>
+  </div>
+
+  <div class="f-art">
+    <svg viewBox="0 0 154 76" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="154" height="76" fill="#FFF4DF"/>
+      <g stroke="#F2A21E" stroke-width="1" stroke-linecap="round" opacity=".55" transform="translate(77 46)">
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(-80)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(-60)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(-40)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(-20)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(20)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(40)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(60)"/>
+        <line x1="0" y1="-19" x2="0" y2="-28" transform="rotate(80)"/>
+      </g>
+      <circle cx="77" cy="46" r="15" fill="#F2A21E"/>
+      <path d="M0 52 Q38 36 77 50 T154 46 V76 H0Z" fill="#c9d5ea"/>
+      <path d="M0 60 Q45 46 90 58 T154 56 V76 H0Z" fill="#8fa6cf"/>
+
+      <!-- child 1 with blocks -->
+      <rect x="23.5" y="56" width="9" height="15" rx="4" fill="#F2A21E"/>
+      <circle cx="28" cy="51" r="4.2" fill="#c68642"/>
+      <path d="M23.8 50.5 a4.2 4.2 0 0 1 8.4 0 q-4.2-2.6-8.4 0z" fill="#2b1b12"/>
+      <rect x="38" y="56" width="5" height="5" fill="#fff"/>
+      <rect x="43" y="56" width="5" height="5" fill="#F2A21E"/>
+      <rect x="40.5" y="51" width="5" height="5" fill="#6f8bc0"/>
+
+      <!-- child 2 with sapling -->
+      <rect x="61.5" y="57" width="9" height="15" rx="4" fill="#fff"/>
+      <circle cx="66" cy="52" r="4.2" fill="#f1c9a5"/>
+      <path d="M61.8 51.5 a4.2 4.2 0 0 1 8.4 0 q-4.2-2.6-8.4 0z" fill="#5a3a22"/>
+      <path d="M84 65 V54" stroke="#4E9F5F" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path d="M84 57 q-6-1-6-6 q6 0 6 6z" fill="#4E9F5F"/>
+      <path d="M84 54 q6-1 6-6 q-6 0-6 6z" fill="#4E9F5F"/>
+
+      <!-- child 3 with book -->
+      <rect x="113.5" y="58" width="9" height="15" rx="4" fill="#6f8bc0"/>
+      <circle cx="118" cy="53" r="4.2" fill="#8d5a3b"/>
+      <path d="M113.8 52.5 a4.2 4.2 0 0 1 8.4 0 q-4.2-2.6-8.4 0z" fill="#1d1410"/>
+      <rect x="123" y="60" width="9" height="6" rx="1" fill="#F2A21E"/>
+      <path d="M127.5 60 V66" stroke="#13284F" stroke-width=".6"/>
+
+      <path d="M0 64 Q38 58 77 64 T154 64 V76 H0Z" fill="#13284F"/>
+    </svg>
+  </div>
+
+  <div class="f-points">
+    <div class="pt"><i>&#10003;</i><div>Learning through play and activity</div></div>
+    <div class="pt"><i>&#10003;</i><div>Regional language along with English</div></div>
+    <div class="pt"><i>&#10003;</i><div>No heavy exam pressure, with term-wise progress reports</div></div>
+  </div>
+
+  <div class="cta">Enquire Now &rarr;</div>
+
+  <div class="strip">
+    <div class="txt">
+      <div><b>Call</b> +91 75880 91984</div>
+      <div><b>WhatsApp</b> +91 78878 91059</div>
+      <div>namratakedia39-ctrl.github.io/FirstHorizon</div>
+      <span class="scan">Scan to visit our website &rarr;</span>
+    </div>
+    <div class="qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&amp;margin=0&amp;data=https%3A%2F%2Fnamratakedia39-ctrl.github.io%2FFirstHorizon%2Fcontact.html%3Fsrc%3Dflyer-a5" alt="QR code to the First Horizon website"></div>
+  </div>
+
+</div>
+
+<!-- ================= BACK ================= -->
+<div class="page">
+
+  <div class="b-body">
+
+    <div>
+      <div class="eyebrow">First Horizon &middot; by The Dnyanoday</div>
+      <h2>Why Parents Choose First Horizon</h2>
+      <div class="cards">
+        <div class="card"><i>1</i><div>NEP 2020-aligned, play-based and competency-based curriculum</div></div>
+        <div class="card"><i>2</i><div>Whole-child growth: physical, social-emotional, language, early maths and creativity</div></div>
+        <div class="card"><i>3</i><div>Regional language along with English, rooted in Indian culture and heritage</div></div>
+        <div class="card"><i>4</i><div>Caring teachers, trained through the "1% Better Educator" programme</div></div>
+        <div class="card"><i>5</i><div>A safe, nurturing environment with CCTV, first aid and a play area</div></div>
+        <div class="card"><i>6</i><div>Parents as partners: monthly meetings, term reports and a parent WhatsApp group</div></div>
+      </div>
+    </div>
+
+    <div>
+      <h3>Our Programmes</h3>
+      <div class="chips">
+        <div class="chip"><b>Tiny Seed</b><span>Playgroup</span><span>2-3 yrs</span></div>
+        <div class="chip"><b>Little Blossom</b><span>Nursery</span><span>3-4 yrs</span></div>
+        <div class="chip"><b>Rising Stars</b><span>Junior KG</span><span>4-5 yrs</span></div>
+        <div class="chip"><b>Shining Vista</b><span>Senior KG</span><span>5-6 yrs</span></div>
+      </div>
+    </div>
+
+    <div>
+      <h3>Admission in 4 Simple Steps</h3>
+      <div class="steps">
+        <div class="st"><i>1</i>Enquire</div>
+        <div class="st"><i>2</i>Our team calls you within 24 hours</div>
+        <div class="st"><i>3</i>Meet our team</div>
+        <div class="st"><i>4</i>Join us</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="gold">
+    Only 20 seats per class &nbsp;|&nbsp; First come, first served
+    <small>Nurturing Future Leaders &middot; Play. Explore. Grow.</small>
+  </div>
+
+  <div class="b-foot">
+    <div class="txt">
+      <div><b>Visit</b> Dnyanoday Education Forum, Janorkar Mangal Karyalaya, Keshav Nagar, Akola, Maharashtra 444001</div>
+      <div><b>Call</b> +91 75880 91984 &nbsp; <b>WhatsApp</b> +91 78878 91059</div>
+      <div><b>Email</b> firsthorizonadmin@gmail.com</div>
+      <div><b>Web</b> namratakedia39-ctrl.github.io/FirstHorizon</div>
+      <div class="scan">Scan to chat on WhatsApp &rarr;</div>
+    </div>
+    <div class="qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&amp;margin=0&amp;data=https%3A%2F%2Fwa.me%2F917887891059" alt="QR code to WhatsApp"></div>
+  </div>
+
+</div>
+
+</body>
+</html>
