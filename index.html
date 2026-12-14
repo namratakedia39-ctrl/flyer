@@ -12,11 +12,14 @@
   --navy:#16294D; --gold:#F2A93B; --coral:#EE7B6B; --sage:#8FBF9F;
   --sky:#BFDDF0; --cream:#FFF9F0; --ink:#2B2F3A; --muted:#6b7183;
   --serif:'Fraunces',Georgia,serif; --sans:'Nunito Sans',Arial,sans-serif;
+
+  /* ===== LOGO SETTINGS (edit here) ===== */
+  --logo-height:14mm;   /* make the logo bigger or smaller */
+  --logo-text:block;    /* change to "none" if logo.png already contains the words "First Horizon" */
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{background:#e8e2d6;font-family:var(--sans);color:var(--ink);font-size:9.5pt;line-height:1.5}
-
 .page{
   width:210mm;height:297mm;margin:10mm auto;background:var(--cream);position:relative;
   overflow:hidden;padding:12mm 14mm 10mm;box-shadow:0 8px 30px rgba(22,41,77,.18);
@@ -24,19 +27,22 @@ body{background:#e8e2d6;font-family:var(--sans);color:var(--ink);font-size:9.5pt
 }
 h1,h2,h3{font-family:var(--serif);color:var(--navy);font-weight:600;line-height:1.15}
 p{margin:0}
+a{color:inherit;text-decoration:none}
 .eyebrow{font-size:7.5pt;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}
 .serif-i{font-family:var(--serif);font-style:italic}
 .gold{color:var(--gold)}
 
-/* header */
+/* header + logo */
 .head{display:flex;align-items:center;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:3mm}
+.logo-img{height:var(--logo-height);width:auto;display:block}
+.logo .txt{display:var(--logo-text)}
 .logo .b{font-family:var(--serif);font-weight:700;font-size:16pt;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);line-height:1}
 .logo .s{font-size:6.5pt;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:1mm}
 .tag{background:var(--gold);color:var(--navy);font-weight:800;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;padding:2mm 4.5mm;border-radius:20mm}
 
 /* hero */
-.hero{background:var(--navy);border-radius:8mm 8mm 8mm 8mm;padding:9mm 10mm;text-align:center;position:relative;overflow:hidden}
+.hero{background:var(--navy);border-radius:8mm;padding:9mm 10mm;text-align:center;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;top:-35mm;left:50%;transform:translateX(-50%);width:130mm;height:60mm;border-radius:50%;background:radial-gradient(circle,rgba(242,169,59,.45),transparent 65%)}
 .hero h1{position:relative;color:var(--cream);font-size:22pt;font-style:italic;font-weight:400;line-height:1.25}
 .hero p{position:relative;color:var(--gold);font-size:8pt;letter-spacing:.22em;text-transform:uppercase;font-weight:800;margin-top:3mm}
@@ -59,7 +65,6 @@ p{margin:0}
 .vals{display:grid;grid-template-columns:repeat(7,1fr);gap:2mm;text-align:center}
 .vals .L{width:11mm;height:11mm;border-radius:50%;background:var(--c);color:var(--navy);font-family:var(--serif);font-weight:700;font-size:14pt;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5mm}
 .vals span{font-size:6.8pt;font-weight:700;color:var(--navy);line-height:1.2;display:block}
-
 .ribbon{margin-top:auto;background:var(--gold);color:var(--navy);text-align:center;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:9pt;padding:3.5mm;border-radius:20mm}
 
 /* page 2 */
@@ -82,21 +87,32 @@ ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--coral);fon
 .steps .n{width:10mm;height:10mm;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5mm}
 .steps b{font-size:8pt;color:var(--navy);display:block;line-height:1.2}
 .steps span{font-size:6.5pt;color:var(--muted);line-height:1.2;display:block}
-.contact{background:var(--navy);color:var(--cream);border-radius:8mm;padding:5mm 7mm;display:grid;grid-template-columns:1fr 30mm;gap:6mm;align-items:center}
+
+/* contact + QR */
+.contact{background:var(--navy);color:var(--cream);border-radius:8mm;padding:5mm 7mm;display:grid;grid-template-columns:1fr 32mm;gap:6mm;align-items:center}
 .contact h2{color:var(--cream);font-size:14pt;margin-bottom:2mm}
 .contact p{font-size:9pt;margin-bottom:1mm}
-.contact .call{color:var(--gold);font-weight:800}
-.qr{width:30mm;height:30mm;border:2px dashed var(--cream);border-radius:4mm;background:var(--cream);color:var(--navy);display:flex;align-items:center;justify-content:center;text-align:center;font-size:7pt;font-weight:700;padding:2mm}
+.contact .call{color:var(--gold);font-weight:800;margin-top:2mm}
+.qrbox{text-align:center}
+.qr{width:32mm;height:32mm;border-radius:4mm;background:#fff;padding:2mm;margin:0 auto}
+.qr img{width:100%;height:100%;object-fit:contain;display:block}
+.qrbox span{display:block;font-size:6.8pt;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:1.5mm}
+
 .legal{font-size:6.5pt;color:var(--muted);text-align:center;line-height:1.35}
 .end{font-family:var(--serif);font-style:italic;text-align:center;color:var(--navy);font-size:9.5pt}
 
-.page.overflow{outline:4px solid red}
+/* overflow warning (screen only, never prints) */
+@media screen{.page.overflow{outline:4px solid red}}
+
+/* print */
 @page{size:A4;margin:0}
 @media print{
   html,body{width:210mm;margin:0;background:none}
   .page{margin:0!important;box-shadow:none!important;height:296.5mm;break-after:page;page-break-after:always}
   .page:last-of-type{break-after:auto;page-break-after:auto}
 }
+
+/* mobile */
 @media screen and (max-width:820px){
   .page{width:100%;height:auto;margin:0 0 10px;padding:20px 16px}
   .two,.grid2,.contact{grid-template-columns:1fr}
@@ -104,25 +120,18 @@ ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--coral);fon
   .vals{grid-template-columns:repeat(4,1fr)}
   .steps{grid-template-columns:repeat(3,1fr)}
   .hero h1{font-size:17pt}
+  .tag{font-size:6.5pt}
 }
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute">
-  <symbol id="sun" viewBox="0 0 120 60">
-    <path d="M20 50a40 40 0 0 1 80 0z" fill="#F2A93B"/>
-    <path d="M14 22l-8-6M106 22l8-6M32 8l-4-8M88 8l4-8" stroke="#F2A93B" stroke-width="3" stroke-linecap="round"/>
-    <line x1="4" y1="54" x2="116" y2="54" stroke="#16294D" stroke-width="3" stroke-linecap="round"/>
-  </symbol>
-</svg>
-
 <!-- ================= PAGE 1 : FRONT ================= -->
 <section class="page">
   <div class="head">
     <div class="logo">
-      <svg width="44" height="22"><use href="#sun"/></svg>
-      <div><div class="b">First Horizon</div><div class="s">by Dnyanoday</div></div>
+      <img class="logo-img" src="logo.png?v=2" alt="First Horizon by Dnyanoday logo">
+      <div class="txt"><div class="b">First Horizon</div><div class="s">by Dnyanoday</div></div>
     </div>
     <div class="tag">Collaboration Prospectus 2027-28</div>
   </div>
@@ -192,8 +201,8 @@ ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--coral);fon
 <section class="page">
   <div class="head">
     <div class="logo">
-      <svg width="44" height="22"><use href="#sun"/></svg>
-      <div><div class="b">First Horizon</div><div class="s">by Dnyanoday</div></div>
+      <img class="logo-img" src="logo.png?v=2" alt="First Horizon by Dnyanoday logo">
+      <div class="txt"><div class="b">First Horizon</div><div class="s">by Dnyanoday</div></div>
     </div>
     <div class="tag">Collaboration Prospectus 2027-28</div>
   </div>
@@ -251,14 +260,16 @@ ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--coral);fon
   <div class="contact">
     <div>
       <h2>Let's start with a conversation</h2>
-      <p>📱 WhatsApp: [7887891059] &nbsp;·&nbsp; 📞 [7588091984]</p>
-      <p>✉️ [firsthorizonadmin@gmail.com] &nbsp;·&nbsp; 🌐 [https://firsthorizon.in/]</p>
-      <p>📍 [Madhav Nagar, Kaulkhed , Akola]</p>
+      <p>📱 WhatsApp: <a href="https://wa.me/917887891059?text=Hello%20First%20Horizon">7887891059</a> &nbsp;·&nbsp; 📞 <a href="tel:+917588091984">7588091984</a></p>
+      <p>✉️ <a href="mailto:firsthorizonadmin@gmail.com">firsthorizonadmin@gmail.com</a></p>
+      <p>🌐 <a href="https://firsthorizon.in/">firsthorizon.in</a></p>
+      <p>📍 Madhav Nagar, Kaulkhed, Akola</p>
       <p class="call">Our team will personally call you within 24 hours.</p>
     </div>
-    <div class="qr" style="border:none;padding:0;background:#fff">
-  <img src="qr-website.png" alt="Scan to visit First Horizon" style="width:100%;height:100%;object-fit:contain">
-</div>
+    <div class="qrbox">
+      <div class="qr"><img src="qr-website.png?v=2" alt="Scan to visit First Horizon"></div>
+      <span>Scan to enquire</span>
+    </div>
   </div>
 
   <p class="end">Twenty years from now, your child won't remember the brochure. They will remember how these years felt.</p>
